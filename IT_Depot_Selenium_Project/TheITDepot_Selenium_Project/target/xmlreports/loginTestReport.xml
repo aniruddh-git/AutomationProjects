@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="428.739" tests="3" skipped="0" failures="0" errors="0">
+<testcase classname="SignUp on TheItDepot Website" name="Successful SignUp on TheItDepot Website - Example #1.1" time="137.534">
+<system-out><![CDATA[
+Given user is on the theitdepot homepage....................................passed
+When user clicks the LoginSignUp Button.....................................passed
+And user clicks the Sign Up here............................................passed
+Then user should navigate to the signUp form................................passed
+When user fills required details in the signup form 'Aniruddha','9876545678','aniruddha35@gmail.com','123456','123456'.passed
+And user clicks the Register Button.........................................passed
+Then user should be registered and logged in to theitdepot website..........passed
+Then user clicks on the sign out button and quits the browser...............passed
+]]></system-out>
+</testcase>
+<testcase classname="SignIn on TheItDepot Website" name="Successful SignIn and SignOut on TheItDepot Website" time="78.917">
+<system-out><![CDATA[
+Given the user is on the theitdepot homepage................................passed
+When user clicks on the LoginSignUp Button..................................passed
+Then the user should navigate to the SignIn form............................passed
+When user fills required details in the SignIn form.........................passed
+And user clicks the SignIn Button...........................................passed
+Then the user should be sign in to theitdepot website.......................passed
+Then the user clicks on the sign out button and quits the browser...........passed
+]]></system-out>
+</testcase>
+<testcase classname="EGift Voucher on TheItDepot Website" name="Successful Purchase an e-gift voucher and place an order - Example #1.1" time="212.015">
+<system-out><![CDATA[
+Given the user is on the homepage...........................................passed
+When the user clicks on LoginSignUp button enters the login details.........passed
+And the user clicks on Signin Button........................................passed
+Then the user should be sign in to the website..............................passed
+When user clicks the egift card button......................................passed
+Then the user should navigate to the e-gift page............................passed
+When user fills the required card details 'Aniruddha','aniruddha@gmail.com','aniruddha@gmail.com','100','1','Amar','Your Birthday Gift'.passed
+And user clicks on buy egift voucher........................................passed
+Then the user should navigate to the checkout page..........................passed
+When user adds the billing address details 'Mr','aman','Bangaluru','460100','Karnataka','aman9@gmail.com','8587766351','Adhya Residency'.passed
+And user adds the delivery address details 'Mr','Sam','Bangaluru','560100','Karnataka','sam12@gmail.com','9887766554','Hotel Sai Ram Suites'.passed
+And user selects the billing and delivery address 'aman','Adhya Residency','Sam','Hotel Sai Ram Suites'.passed
+Then user clicks on the continue to shipping courier........................passed
+Then the user should navigate to the shipping information page..............passed
+When user fills the required shipping information...........................passed
+And user clicks on the continue to payment Button...........................passed
+Then the user should navigate to the payment information page...............passed
+When user selects the payment option and fills the required details.........passed
+And user clicks on the continue to order review Button......................passed
+Then the user should navigate to the order review page......................passed
+When user reviews the order and clicks on place order Button................passed
+Then the user should navigate to the order confirmation page................passed
+Then the user logs out of the website and exits the browser.................passed
+]]></system-out>
+</testcase>
+</testsuite>

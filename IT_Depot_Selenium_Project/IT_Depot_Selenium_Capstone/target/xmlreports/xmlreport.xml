@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="135.666" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Checking the Login Functionality" name="Login cart Functionality and Add Product to Cart - Example #1.1" time="135.258">
+<system-out><![CDATA[
+Given User Launch the ITDepot Browser.......................................passed
+And Enter the syamsubhashtadavarthi@gmail.com and Depot@123 in textbox and Click Login.passed
+When User Click on the Trending link........................................passed
+And User Click on the product and add to cart...............................passed
+And User Click on CourierDetails for Payment................................passed
+And User fill payment details...............................................passed
+And User Click on Continue Review...........................................passed
+Then User Navigate to OrderConfirmation Page................................passed
+]]></system-out>
+</testcase>
+</testsuite>

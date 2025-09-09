@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="19"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="53.185">
+  <properties />
+  
+  
+            <testcase name="AirportsDistance" time="0.380" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="getAirportsByID" time="0.578" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="DeleteAll" time="0.380" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="PostFavoriteAirport" time="0.422" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="getAirportsByID" time="0.444" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="PostTokens" time="0.663" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="PostFavoriteAirport" time="21.971" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="PatchFavoriteAirport" time="0.366" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="AirportsDistance" time="0.419" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="getAllAirports" time="1.475" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="PostFavoriteAirport" time="0.393" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="getAirportsByID" time="0.390" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="DeleteByID" time="0.401" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="getAirportsByID" time="0.387" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="GetAllFavoriteAirports" time="0.373" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="GetFavoriteAirportByID" time="0.362" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="getAirportsByID" time="0.381" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="getAirportsByID" time="0.857" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+                <testcase name="PostFavoriteAirport" time="0.789" classname="com.hm.CapstoneAirPortGapAPI.AirportGapAPI" />
+      
+</testsuite>

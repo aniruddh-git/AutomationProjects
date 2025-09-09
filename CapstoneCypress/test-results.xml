@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="24.812" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2024-01-16T04:08:06" tests="0" file="cypress\e2e\SignUp.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Checking the SignUp functionality" timestamp="2024-01-16T04:08:06" tests="1" time="24.789" failures="0">
+    <testcase name="Checking the SignUp functionality should be able to signup user with valid data" time="20.793" classname="should be able to signup user with valid data">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,79 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1705377327433' stop='1705377392175'>
+    <name>Checking the Brand option functionality of the navbar options</name>
+    <title>Checking the Brand option functionality of the navbar options</title>
+    <test-cases>
+        <test-case start='1705377327433' status='passed' stop='1705377341288'>
+            <name>should navigate to Major League Baseball section</name>
+            <title>should navigate to Major League Baseball section</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1705377341392' status='passed' stop='1705377348349'>
+            <name>should navigate to NBA section</name>
+            <title>should navigate to NBA section</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1705377348410' status='passed' stop='1705377354174'>
+            <name>should navigate to New Era cap section</name>
+            <title>should navigate to New Era cap section</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1705377354233' status='passed' stop='1705377360924'>
+            <name>should navigate to Cricket section</name>
+            <title>should navigate to Cricket section</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1705377360996' status='passed' stop='1705377367142'>
+            <name>should navigate to Domestic football section</name>
+            <title>should navigate to Domestic football section</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1705377367204' status='passed' stop='1705377373855'>
+            <name>should navigate to International Football section</name>
+            <title>should navigate to International Football section</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1705377373914' status='passed' stop='1705377380075'>
+            <name>should navigate to NFL section</name>
+            <title>should navigate to NFL section</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1705377380136' status='passed' stop='1705377386359'>
+            <name>should navigate to Movies and TV shows section</name>
+            <title>should navigate to Movies and TV shows section</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1705377386486' status='passed' stop='1705377392175'>
+            <name>should navigate to Other section</name>
+            <title>should navigate to Other section</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>
